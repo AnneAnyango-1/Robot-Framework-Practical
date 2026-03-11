@@ -53,11 +53,11 @@ This project utilizes the following key libraries and frameworks:
 - **Appium**: Mobile automation server
 - **UiAutomator2**: Android UI automation driver
 
-## �🛠️ Installation
+##  Installation
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/robot-framework-exam.git
+   git clone https://github.com/AnneAnyango-1/Robot-Framework-Practical.git
    cd robot-framework-exam
    ```
 
