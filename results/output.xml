@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-03-10T12:44:10.737611" rpa="false" schemaversion="5">
+<suite id="s1" name="Robot-Framework-Exam" source="C:\Users\User\Desktop\robot-framework-exam">
+<suite id="s1-s1" name="Tests" source="C:\Users\User\Desktop\robot-framework-exam\tests">
+<suite id="s1-s1-s1" name="Ui" source="C:\Users\User\Desktop\robot-framework-exam\tests\ui">
+<suite id="s1-s1-s1-s1" name="Login Test" source="C:\Users\User\Desktop\robot-framework-exam\tests\ui\login_test.robot">
+<test id="s1-s1-s1-s1-t1" name="Landing Page Should Load Successfully" line="12">
+<kw name="Open Landing Page" owner="ui_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:44:11.385969" level="INFO">Opening browser 'chrome' to base url 'https://kiwamitech.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-10T12:44:11.384681" elapsed="3.617549"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-10T12:44:15.002719" elapsed="0.031755"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:44:11.382606" elapsed="3.652116"/>
+</kw>
+<kw name="Verify Page Loaded" owner="ui_keywords">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:44:15.044689" level="INFO">Page title is 'Kiwami Tech'.</msg>
+<arg>Kiwami Tech</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-03-10T12:44:15.036056" elapsed="0.008897"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:44:15.035237" elapsed="0.010071"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:44:15.064928" level="INFO">Current page contains element '//a[text()='Home']'.</msg>
+<arg>${NAV_HOME}</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-03-10T12:44:15.045905" elapsed="0.019541"/>
+</kw>
+<tag>ui</tag>
+<status status="PASS" start="2026-03-10T12:44:11.376327" elapsed="3.690529"/>
+</test>
+<test id="s1-s1-s1-s1-t2" name="About Section Should Be Visible" line="16">
+<kw name="Open Landing Page" owner="ui_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:44:15.095109" level="INFO">Opening browser 'chrome' to base url 'https://kiwamitech.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-10T12:44:15.094318" elapsed="3.703276"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-10T12:44:18.797915" elapsed="0.032224"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:44:15.093209" elapsed="3.737290"/>
+</kw>
+<kw name="Scroll To About Section" owner="ui_keywords">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${ABOUT_SECTION}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-03-10T12:44:18.831590" elapsed="0.336375"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:44:18.831038" elapsed="0.337595"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:44:19.249935" level="INFO">Element '//h2[text()='About Us']' is displayed.</msg>
+<arg>${ABOUT_SECTION}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-10T12:44:19.169767" elapsed="0.081164"/>
+</kw>
+<tag>ui</tag>
+<status status="PASS" start="2026-03-10T12:44:15.079110" elapsed="4.172989"/>
+</test>
+<test id="s1-s1-s1-s1-t3" name="Services Section Should Display All Services" line="20">
+<kw name="Open Landing Page" owner="ui_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:44:19.284254" level="INFO">Opening browser 'chrome' to base url 'https://kiwamitech.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-10T12:44:19.282295" elapsed="3.702990"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-10T12:44:22.985552" elapsed="0.035869"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:44:19.280275" elapsed="3.741390"/>
+</kw>
+<kw name="Scroll To Services Section" owner="ui_keywords">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${SERVICES_SECTION}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-03-10T12:44:23.022645" elapsed="0.320735"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:44:23.022075" elapsed="0.322117"/>
+</kw>
+<kw name="Element Should Not Be Visible" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:44:23.393064" level="INFO">Element '//*[@id="services"]/div/div[2]/div[1]/div/h4/a' exists but is not displayed.</msg>
+<arg>${SERVICE_DEVICE}</arg>
+<doc>Verifies that the element identified by ``locator`` is NOT visible.</doc>
+<status status="PASS" start="2026-03-10T12:44:23.344935" elapsed="0.049515"/>
+</kw>
+<kw name="Element Should Not Be Visible" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:44:23.428710" level="INFO">Element '//*[@id="services"]/div/div[2]/div[2]/div/h4/a' exists but is not displayed.</msg>
+<arg>${SERVICE_AUTOMATION}</arg>
+<doc>Verifies that the element identified by ``locator`` is NOT visible.</doc>
+<status status="PASS" start="2026-03-10T12:44:23.395205" elapsed="0.033769"/>
+</kw>
+<kw name="Element Should Not Be Visible" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:44:23.455109" level="INFO">Element '//*[@id="services"]/div/div[2]/div[3]/div/h4/a' exists but is not displayed.</msg>
+<arg>${SERVICE_NONFUNC}</arg>
+<doc>Verifies that the element identified by ``locator`` is NOT visible.</doc>
+<status status="PASS" start="2026-03-10T12:44:23.429547" elapsed="0.025800"/>
+</kw>
+<kw name="Element Should Not Be Visible" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:44:23.483525" level="INFO">Element '//*[@id="services"]/div/div[2]/div[4]/div/h4/a' exists but is not displayed.</msg>
+<arg>${SERVICE_MANUAL}</arg>
+<doc>Verifies that the element identified by ``locator`` is NOT visible.</doc>
+<status status="PASS" start="2026-03-10T12:44:23.455789" elapsed="0.027982"/>
+</kw>
+<tag>ui</tag>
+<status status="PASS" start="2026-03-10T12:44:19.265809" elapsed="4.218406"/>
+</test>
+<test id="s1-s1-s1-s1-t4" name="User Can Navigate To Kiwami School" line="27">
+<kw name="Open Landing Page" owner="ui_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:44:23.502845" level="INFO">Opening browser 'chrome' to base url 'https://kiwamitech.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-10T12:44:23.502304" elapsed="105.691895"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-10T12:46:09.194638" elapsed="0.035429"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:44:23.501445" elapsed="105.729054"/>
+</kw>
+<kw name="Click Kiwami School" owner="ui_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:46:09.232862" level="INFO">Clicking element '//a[text()='Kiwami School']'.</msg>
+<arg>${NAV_SCHOOL}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T12:46:09.232132" elapsed="0.148514"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:46:09.231403" elapsed="0.149440"/>
+</kw>
+<kw name="Location Should Contain" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:46:09.425293" level="INFO">Current location contains 'kiwamitech.com'.</msg>
+<arg>kiwamitech.com</arg>
+<doc>Verifies that the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-03-10T12:46:09.381171" elapsed="0.044734"/>
+</kw>
+<tag>ui</tag>
+<status status="PASS" start="2026-03-10T12:44:23.489018" elapsed="105.937544"/>
+</test>
+<test id="s1-s1-s1-s1-t5" name="User Can Navigate To Kiwami Tech Community" line="31">
+<kw name="Open Landing Page" owner="ui_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:46:09.442899" level="INFO">Opening browser 'chrome' to base url 'https://kiwamitech.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-10T12:46:09.442425" elapsed="3.772832"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-10T12:46:13.215569" elapsed="0.050542"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:46:09.441763" elapsed="3.824578"/>
+</kw>
+<kw name="Click Community" owner="ui_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:46:13.267608" level="INFO">Clicking element '//a[text()='Kiwami Tech Community']'.</msg>
+<arg>${NAV_COMMUNITY}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T12:46:13.267259" elapsed="3.456188"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:46:13.266740" elapsed="3.457138"/>
+</kw>
+<kw name="Location Should Contain" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:46:16.731635" level="INFO">Current location contains 'docs.google.com'.</msg>
+<arg>docs.google.com</arg>
+<doc>Verifies that the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-03-10T12:46:16.724467" elapsed="0.007472"/>
+</kw>
+<tag>ui</tag>
+<status status="PASS" start="2026-03-10T12:46:09.437129" elapsed="7.295365"/>
+</test>
+<test id="s1-s1-s1-s1-t6" name="User Can Navigate To Software QA Events" line="35">
+<kw name="Open Landing Page" owner="ui_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:46:16.744476" level="INFO">Opening browser 'chrome' to base url 'https://kiwamitech.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-10T12:46:16.744049" elapsed="63.054277"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-10T12:47:19.798682" elapsed="0.046619"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:46:16.743444" elapsed="63.102197"/>
+</kw>
+<kw name="Click QA Events" owner="ui_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:47:19.847249" level="INFO">Clicking element '//span[text()='Software QA Events']'.</msg>
+<arg>${NAV_EVENTS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T12:47:19.846836" elapsed="0.191733"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:47:19.846237" elapsed="0.193370"/>
+</kw>
+<kw name="Location Should Be" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:47:20.451411" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-14.png"&gt;&lt;img src="selenium-screenshot-14.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-10T12:47:20.451964" level="FAIL">Location should have been 'https://kiwamitech.com/index.html#' but was 'https://kiwamitech.com/#'.</msg>
+<arg>https://kiwamitech.com/index.html#</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<status status="FAIL" start="2026-03-10T12:47:20.040155" elapsed="0.422777">Location should have been 'https://kiwamitech.com/index.html#' but was 'https://kiwamitech.com/#'.</status>
+</kw>
+<tag>ui</tag>
+<status status="FAIL" start="2026-03-10T12:46:16.738949" elapsed="63.724443">Location should have been 'https://kiwamitech.com/index.html#' but was 'https://kiwamitech.com/#'.</status>
+</test>
+<test id="s1-s1-s1-s1-t7" name="User Can Access Hire Talent Page" line="39">
+<kw name="Open Landing Page" owner="ui_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:47:20.479816" level="INFO">Opening browser 'chrome' to base url 'https://kiwamitech.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-10T12:47:20.479358" elapsed="4.100430"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-10T12:47:24.580068" elapsed="0.099669"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:47:20.478835" elapsed="4.201278"/>
+</kw>
+<kw name="Click Hire Talent" owner="ui_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:47:24.681700" level="INFO">Clicking element '//*[@id="navbar"]/ul/li[7]/a'.</msg>
+<arg>${HIRE_TALENT_BTN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T12:47:24.681145" elapsed="5.742916"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:47:24.680619" elapsed="5.743669"/>
+</kw>
+<kw name="Location Should Contain" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:47:30.434253" level="INFO">Current location contains 'careers'.</msg>
+<arg>careers</arg>
+<doc>Verifies that the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-03-10T12:47:30.424671" elapsed="0.009966"/>
+</kw>
+<tag>ui</tag>
+<status status="PASS" start="2026-03-10T12:47:20.469680" elapsed="9.965364"/>
+</test>
+<test id="s1-s1-s1-s1-t8" name="Learn More Button Should Be Clickable" line="43">
+<kw name="Open Landing Page" owner="ui_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:47:30.449123" level="INFO">Opening browser 'chrome' to base url 'https://kiwamitech.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-10T12:47:30.448633" elapsed="56.805988"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-10T12:48:27.255821" elapsed="0.065104"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:47:30.447795" elapsed="56.873341"/>
+</kw>
+<kw name="Scroll To About Section" owner="ui_keywords">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${ABOUT_SECTION}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-03-10T12:48:27.322145" elapsed="0.305721"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:48:27.321645" elapsed="0.307088"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:48:27.727069" level="INFO">Element '//*[@id="about"]/div/div[2]/div[2]/a' is displayed.</msg>
+<arg>${LEARN_MORE_BTN}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-10T12:48:27.630190" elapsed="0.097521"/>
+</kw>
+<tag>ui</tag>
+<status status="PASS" start="2026-03-10T12:47:30.439275" elapsed="57.289033"/>
+</test>
+<test id="s1-s1-s1-s1-t9" name="Navigation Menu Should Be Visible" line="47">
+<kw name="Open Landing Page" owner="ui_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:48:27.746878" level="INFO">Opening browser 'chrome' to base url 'https://kiwamitech.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-10T12:48:27.746248" elapsed="3.939876"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-10T12:48:31.686607" elapsed="0.048738"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:48:27.745238" elapsed="3.990417"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:48:31.777470" level="INFO">Element '//a[text()='Home']' is displayed.</msg>
+<arg>${NAV_HOME}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-10T12:48:31.736088" elapsed="0.041868"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:48:31.819047" level="INFO">Element '//a[text()='Kiwami School']' is displayed.</msg>
+<arg>${NAV_SCHOOL}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-10T12:48:31.784900" elapsed="0.034748"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:48:31.844032" level="INFO">Element '//a[text()='Kiwami Tech Community']' is displayed.</msg>
+<arg>${NAV_COMMUNITY}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-10T12:48:31.820329" elapsed="0.024108"/>
+</kw>
+<tag>ui</tag>
+<status status="PASS" start="2026-03-10T12:48:27.739372" elapsed="4.107853"/>
+</test>
+<test id="s1-s1-s1-s1-t10" name="Scroll To Top Button Should Work" line="52">
+<kw name="Open Landing Page" owner="ui_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:48:31.877195" level="INFO">Opening browser 'chrome' to base url 'https://kiwamitech.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-10T12:48:31.876075" elapsed="61.343433"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-10T12:49:33.222586" elapsed="0.069419"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:48:31.875183" elapsed="61.417120"/>
+</kw>
+<kw name="Scroll To Services Section" owner="ui_keywords">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${SERVICES_SECTION}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-03-10T12:49:33.293561" elapsed="0.330056"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:49:33.292873" elapsed="0.331615"/>
+</kw>
+<kw name="Scroll Back To Top" owner="ui_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-10T12:49:33.628629" level="INFO">Clicking element '//*[@id="header"]'.</msg>
+<arg>${SCROLL_TOP_BTN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T12:49:33.627470" elapsed="0.547074"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:49:33.625992" elapsed="0.548840"/>
+</kw>
+<tag>ui</tag>
+<status status="PASS" start="2026-03-10T12:48:31.859134" elapsed="62.316204"/>
+</test>
+<kw name="Close Browser Session" owner="ui_keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-10T12:49:34.187243" elapsed="2.213788"/>
+</kw>
+<status status="PASS" start="2026-03-10T12:49:34.185752" elapsed="2.216721"/>
+</kw>
+<doc>UI tests for Kiwami  page</doc>
+<status status="FAIL" start="2026-03-10T12:44:10.878313" elapsed="325.524797"/>
+</suite>
+<status status="FAIL" start="2026-03-10T12:44:10.870881" elapsed="325.567352"/>
+</suite>
+<status status="FAIL" start="2026-03-10T12:44:10.864987" elapsed="325.606260"/>
+</suite>
+<status status="FAIL" start="2026-03-10T12:44:10.746567" elapsed="325.746151"/>
+</suite>
+<statistics>
+<total>
+<stat pass="9" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="9" fail="1" skip="0">ui</stat>
+</tag>
+<suite>
+<stat name="Robot-Framework-Exam" id="s1" pass="9" fail="1" skip="0">Robot-Framework-Exam</stat>
+<stat name="Tests" id="s1-s1" pass="9" fail="1" skip="0">Robot-Framework-Exam.Tests</stat>
+<stat name="Ui" id="s1-s1-s1" pass="9" fail="1" skip="0">Robot-Framework-Exam.Tests.Ui</stat>
+<stat name="Login Test" id="s1-s1-s1-s1" pass="9" fail="1" skip="0">Robot-Framework-Exam.Tests.Ui.Login Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

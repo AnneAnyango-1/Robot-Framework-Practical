@@ -1,0 +1,355 @@
+{
+  "info": {
+    "_postman_id": "3ef2014f-6c77-48a8-928d-824fcbc20aa4",
+    "name": "Waste Management",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52207269",
+    "_collection_link": "https://go.postman.co/collection/52207269-3ef2014f-6c77-48a8-928d-824fcbc20aa4?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "wasteadminregister",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n           \r\n                \"fname\":\"fname\",\r\n                \"lname\":\"lname\",\r\n                \"phone\":\"phone\",  \r\n                \"email\":\"jaczebos1no@gmail.com\",\r\n                \"password\":\"Are!!764\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jewapropertypro.com/infinity/jewaapp/api/wasteadminregister",
+          "protocol": "https",
+          "host": [
+            "jewapropertypro",
+            "com"
+          ],
+          "path": [
+            "infinity",
+            "jewaapp",
+            "api",
+            "wasteadminregister"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "wasteadminlogin",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n             \r\n                \"email\":\"jaczebos1o@gmail.com\",\r\n                \"password\":\"Are!!764\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jewapropertypro.com/infinity/jewaapp/api/wasteadminlogin",
+          "protocol": "https",
+          "host": [
+            "jewapropertypro",
+            "com"
+          ],
+          "path": [
+            "infinity",
+            "jewaapp",
+            "api",
+            "wasteadminlogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addsmokingzone",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n                     \"user_id\":\"1\",\r\n                           \"fullname\":\"fullname\",\r\n                           \"latitude\":\"latitude\",\r\n                           \"longitude\":\"longitude\",\r\n                           \"alias\":\"alias\",\r\n                           \"radius\":\"alias\",\r\n                \"status\":\"status\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jewapropertypro.com/infinity/jewaapp/api/addsmokingzone",
+          "protocol": "https",
+          "host": [
+            "jewapropertypro",
+            "com"
+          ],
+          "path": [
+            "infinity",
+            "jewaapp",
+            "api",
+            "addsmokingzone"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addwastesection",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n                     \"user_id\":\"1\",\r\n                           \"fullname\":\"fullname\",\r\n                           \"latitude\":\"latitude\",\r\n                           \"longitude\":\"longitude\",\r\n                           \"alias\":\"alias\",\r\n                \"status\":\"status\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jewapropertypro.com/infinity/jewaapp/api/addwastesection",
+          "protocol": "https",
+          "host": [
+            "jewapropertypro",
+            "com"
+          ],
+          "path": [
+            "infinity",
+            "jewaapp",
+            "api",
+            "addwastesection"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updatesmokingzone",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n                     \"id\":\"1\",\r\n                          \r\n                \"status\":\"Inactive\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jewapropertypro.com/infinity/jewaapp/api/updatesmokingzone",
+          "protocol": "https",
+          "host": [
+            "jewapropertypro",
+            "com"
+          ],
+          "path": [
+            "infinity",
+            "jewaapp",
+            "api",
+            "updatesmokingzone"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updatewastesection",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n                     \"id\":\"1\",\r\n                          \r\n                \"status\":\"Inactive\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jewapropertypro.com/infinity/jewaapp/api/updatewastesection",
+          "protocol": "https",
+          "host": [
+            "jewapropertypro",
+            "com"
+          ],
+          "path": [
+            "infinity",
+            "jewaapp",
+            "api",
+            "updatewastesection"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deletesmokingzone",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n                     \"id\":\"1\",\r\n                          \r\n                \"status\":\"Inactive\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jewapropertypro.com/infinity/jewaapp/api/deletesmokingzone",
+          "protocol": "https",
+          "host": [
+            "jewapropertypro",
+            "com"
+          ],
+          "path": [
+            "infinity",
+            "jewaapp",
+            "api",
+            "deletesmokingzone"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deletewastesection",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n                     \"id\":\"1\",\r\n                          \r\n                \"status\":\"Inactive\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jewapropertypro.com/infinity/jewaapp/api/deletewastesection",
+          "protocol": "https",
+          "host": [
+            "jewapropertypro",
+            "com"
+          ],
+          "path": [
+            "infinity",
+            "jewaapp",
+            "api",
+            "deletewastesection"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getwastesection",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n                    \r\n                           \"alias\":\"alias\"\r\n               \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jewapropertypro.com/infinity/jewaapp/api/getwastesection",
+          "protocol": "https",
+          "host": [
+            "jewapropertypro",
+            "com"
+          ],
+          "path": [
+            "infinity",
+            "jewaapp",
+            "api",
+            "getwastesection"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getsmokingzone",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n           \"alias\":\"alias\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jewapropertypro.com/infinity/jewaapp/api/getsmokingzone",
+          "protocol": "https",
+          "host": [
+            "jewapropertypro",
+            "com"
+          ],
+          "path": [
+            "infinity",
+            "jewaapp",
+            "api",
+            "getsmokingzone"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getlocations",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n           \"alias\":\"alias\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jewapropertypro.com/infinity/jewaapp/api/getlocations",
+          "protocol": "https",
+          "host": [
+            "jewapropertypro",
+            "com"
+          ],
+          "path": [
+            "infinity",
+            "jewaapp",
+            "api",
+            "getlocations"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-03-11T12:00:18.599328" rpa="false" schemaversion="5">
+<suite id="s1" name="Mobile Test" source="C:\Users\User\Desktop\robot-framework-exam\tests\mobile\mobile_test.robot">
+<kw name="Open App" owner="mobile_keywords" type="SETUP">
+<kw name="Open Application" owner="AppiumLibrary">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2026-03-11T12:00:19.427570" level="FAIL">No application is open</msg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="FAIL" start="2026-03-11T12:00:19.427309" elapsed="0.007988">No application is open</status>
+</kw>
+<msg time="2026-03-11T12:00:19.436841" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2026-03-11T12:00:19.437182" level="FAIL">InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)</msg>
+<arg>http://127.0.0.1:4723</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>app=${APP}</arg>
+<arg>appPackage=${APP_PACKAGE}</arg>
+<arg>appActivity=${APP_ACTIVITY}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="FAIL" start="2026-03-11T12:00:19.361874" elapsed="0.076772">InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)</status>
+</kw>
+<kw name="Handle Notifications" owner="mobile_keywords">
+<doc>Click 'Allow' on system notification pop-up if it appears</doc>
+<status status="NOT RUN" start="2026-03-11T12:00:19.438905" elapsed="0.000033"/>
+</kw>
+<doc>Launch the app and handle system pop-ups</doc>
+<status status="FAIL" start="2026-03-11T12:00:19.361243" elapsed="0.077822">InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)</status>
+</kw>
+<test id="s1-t1" name="Test App Launch" line="11">
+<doc>Verify that the app launches successfully</doc>
+<status status="FAIL" start="2026-03-11T12:00:19.439152" elapsed="0.000509">Parent suite setup failed:
+InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)</status>
+</test>
+<test id="s1-t2" name="Test Successful Login" line="16">
+<status status="FAIL" start="2026-03-11T12:00:19.440900" elapsed="0.000410">Parent suite setup failed:
+InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)</status>
+</test>
+<test id="s1-t3" name="Test Successful Registration" line="20">
+<status status="FAIL" start="2026-03-11T12:00:19.442697" elapsed="0.000386">Parent suite setup failed:
+InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)</status>
+</test>
+<test id="s1-t4" name="Test Open Notifications" line="24">
+<status status="FAIL" start="2026-03-11T12:00:19.444274" elapsed="0.000349">Parent suite setup failed:
+InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)</status>
+</test>
+<test id="s1-t5" name="Test Open Communities" line="29">
+<status status="FAIL" start="2026-03-11T12:00:19.445915" elapsed="0.000479">Parent suite setup failed:
+InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)</status>
+</test>
+<test id="s1-t6" name="Test Open Profile" line="34">
+<status status="FAIL" start="2026-03-11T12:00:19.449467" elapsed="0.000655">Parent suite setup failed:
+InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)</status>
+</test>
+<test id="s1-t7" name="Test Login With Invalid Password" line="40">
+<status status="FAIL" start="2026-03-11T12:00:19.451695" elapsed="0.000395">Parent suite setup failed:
+InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)</status>
+</test>
+<test id="s1-t8" name="Test Login With Invalid Username" line="44">
+<status status="FAIL" start="2026-03-11T12:00:19.453397" elapsed="0.000679">Parent suite setup failed:
+InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)</status>
+</test>
+<test id="s1-t9" name="Test Register With Invalid Email" line="48">
+<status status="FAIL" start="2026-03-11T12:00:19.455589" elapsed="0.000598">Parent suite setup failed:
+InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)</status>
+</test>
+<kw name="Close App" owner="mobile_keywords" type="TEARDOWN">
+<kw name="Close Application" owner="AppiumLibrary">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2026-03-11T12:00:19.458401" level="FAIL">No application is open</msg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="FAIL" start="2026-03-11T12:00:19.458235" elapsed="0.001403">No application is open</status>
+</kw>
+<msg time="2026-03-11T12:00:19.460919" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2026-03-11T12:00:19.461405" level="FAIL">No application is open</msg>
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="FAIL" start="2026-03-11T12:00:19.458033" elapsed="0.004890">No application is open</status>
+</kw>
+<doc>Close the app</doc>
+<status status="FAIL" start="2026-03-11T12:00:19.457811" elapsed="0.005410">No application is open</status>
+</kw>
+<status status="FAIL" start="2026-03-11T12:00:18.602104" elapsed="0.861280">Suite setup failed:
+InvalidArgumentException: Message: 'automationName' is required to be present
+Stacktrace:
+InvalidArgumentError: 'automationName' is required to be present
+    at processCapabilities (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\capabilities.js:237:19)
+    at parseCapsForInnerDriver (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\utils.js:117:61)
+    at AppiumDriver.createSession (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:270:68)
+    at runCommandPromise (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:121:30)
+    at AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:162:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async defaultBehavior (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:631:24)
+    at async AppiumDriver.executeWrappedCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:726:22)
+    at async AppiumDriver.executeCommand (C:\Users\User\AppData\Roaming\npm\node_modules\appium\build\lib\appium.js:645:21)
+    at async asyncHandler (C:\Users\User\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:353:25)
+
+Also suite teardown failed:
+No application is open</status>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="9" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Mobile Test" id="s1" pass="0" fail="9" skip="0">Mobile Test</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-03-11T12:00:19.436841" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2026-03-11T12:00:19.460919" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+</errors>
+</robot>

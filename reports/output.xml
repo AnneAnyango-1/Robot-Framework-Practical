@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-03-11T14:24:19.191212" rpa="false" schemaversion="5">
+<suite id="s1" name="Mobile" source="C:\Users\User\Desktop\robot-framework-exam\tests\mobile">
+<suite id="s1-s1" name="Mobile Test" source="C:\Users\User\Desktop\robot-framework-exam\tests\mobile\mobile_test.robot">
+<kw name="Open App" owner="mobile_keywords" type="SETUP">
+<kw name="Open Application" owner="AppiumLibrary">
+<msg time="2026-03-11T14:24:21.915311" level="WARN">Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session</msg>
+<msg time="2026-03-11T14:24:23.933349" level="WARN">Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session</msg>
+<msg time="2026-03-11T14:24:25.977062" level="WARN">Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session</msg>
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2026-03-11T14:24:28.013012" level="FAIL">No application is open</msg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="FAIL" start="2026-03-11T14:24:28.012039" elapsed="0.282211">No application is open</status>
+</kw>
+<msg time="2026-03-11T14:24:28.296940" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2026-03-11T14:24:28.297474" level="FAIL">MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</msg>
+<arg>http://127.0.0.1:4723</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>app=${APP}</arg>
+<arg>appPackage=${APP_PACKAGE}</arg>
+<arg>appActivity=${APP_ACTIVITY}</arg>
+<arg>automationName=${AUTOMATION_NAME}</arg>
+<arg>autoGrantPermissions=true</arg>
+<arg>noReset=true</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="FAIL" start="2026-03-11T14:24:19.893151" elapsed="8.412262">MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</status>
+</kw>
+<kw name="Handle Notifications" owner="mobile_keywords">
+<status status="NOT RUN" start="2026-03-11T14:24:28.305772" elapsed="0.000045"/>
+</kw>
+<doc>Launch the app and handle system pop-ups</doc>
+<status status="FAIL" start="2026-03-11T14:24:19.892496" elapsed="8.413482">MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</status>
+</kw>
+<test id="s1-s1-t1" name="Test App Launch" line="11">
+<doc>Verify that the app launches successfully</doc>
+<status status="FAIL" start="2026-03-11T14:24:28.306084" elapsed="0.000676">Parent suite setup failed:
+MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</status>
+</test>
+<test id="s1-s1-t2" name="Test Successful Login" line="16">
+<status status="FAIL" start="2026-03-11T14:24:28.308054" elapsed="0.000607">Parent suite setup failed:
+MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</status>
+</test>
+<test id="s1-s1-t3" name="Test Successful Registration" line="20">
+<status status="FAIL" start="2026-03-11T14:24:28.309664" elapsed="0.000569">Parent suite setup failed:
+MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</status>
+</test>
+<test id="s1-s1-t4" name="Test Open Notifications" line="24">
+<status status="FAIL" start="2026-03-11T14:24:28.311130" elapsed="0.000373">Parent suite setup failed:
+MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</status>
+</test>
+<test id="s1-s1-t5" name="Test Open Communities" line="29">
+<status status="FAIL" start="2026-03-11T14:24:28.312520" elapsed="0.000499">Parent suite setup failed:
+MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</status>
+</test>
+<test id="s1-s1-t6" name="Test Open Profile" line="34">
+<status status="FAIL" start="2026-03-11T14:24:28.314203" elapsed="0.000550">Parent suite setup failed:
+MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</status>
+</test>
+<test id="s1-s1-t7" name="Test Login With Invalid Password" line="40">
+<status status="FAIL" start="2026-03-11T14:24:28.315627" elapsed="0.000445">Parent suite setup failed:
+MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</status>
+</test>
+<test id="s1-s1-t8" name="Test Login With Invalid Username" line="44">
+<status status="FAIL" start="2026-03-11T14:24:28.316795" elapsed="0.000550">Parent suite setup failed:
+MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</status>
+</test>
+<test id="s1-s1-t9" name="Test Register With Invalid Email" line="48">
+<status status="FAIL" start="2026-03-11T14:24:28.318348" elapsed="0.000501">Parent suite setup failed:
+MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</status>
+</test>
+<kw name="Close App" owner="mobile_keywords" type="TEARDOWN">
+<kw name="Close Application" owner="AppiumLibrary">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2026-03-11T14:24:28.321528" level="FAIL">No application is open</msg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="FAIL" start="2026-03-11T14:24:28.321372" elapsed="0.001321">No application is open</status>
+</kw>
+<msg time="2026-03-11T14:24:28.324061" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2026-03-11T14:24:28.324387" level="FAIL">No application is open</msg>
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="FAIL" start="2026-03-11T14:24:28.321142" elapsed="0.003963">No application is open</status>
+</kw>
+<doc>Close the app</doc>
+<status status="FAIL" start="2026-03-11T14:24:28.320809" elapsed="0.004435">No application is open</status>
+</kw>
+<status status="FAIL" start="2026-03-11T14:24:19.245808" elapsed="9.079516">Suite setup failed:
+MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=4723): Max retries exceeded with url: /session (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+
+Also suite teardown failed:
+No application is open</status>
+</suite>
+<status status="FAIL" start="2026-03-11T14:24:19.192875" elapsed="9.133844"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="9" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Mobile" id="s1" pass="0" fail="9" skip="0">Mobile</stat>
+<stat name="Mobile Test" id="s1-s1" pass="0" fail="9" skip="0">Mobile.Mobile Test</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-03-11T14:24:21.915311" level="WARN">Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session</msg>
+<msg time="2026-03-11T14:24:23.933349" level="WARN">Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session</msg>
+<msg time="2026-03-11T14:24:25.977062" level="WARN">Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='127.0.0.1', port=4723): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session</msg>
+<msg time="2026-03-11T14:24:28.296940" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2026-03-11T14:24:28.324061" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+</errors>
+</robot>
