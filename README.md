@@ -30,7 +30,7 @@ Before running the tests, ensure you have the following installed:
 - **Appium Server**: `npm install -g appium`
 - **UiAutomator2 Driver**: `appium driver install uiautomator2`
 
-## � Libraries Used
+##  Libraries Used
 
 This project utilizes the following key libraries and frameworks:
 
@@ -151,7 +151,7 @@ robot -d reports -v BROWSER:firefox tests/ui
 robot --debug -d reports tests/ui/login_test.robot
 ```
 
-## 🔧 Configuration
+##  Configuration
 
 ### Environment Variables
 Edit `resources/variables/variables.robot` to configure:
