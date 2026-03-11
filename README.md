@@ -232,3 +232,7 @@ For questions or issues:
 - [RequestsLibrary](https://github.com/MarketSquare/robotframework-requests)
 - [AppiumLibrary](https://github.com/serhatbolsu/robotframework-appiumlibrary)
 - [Appium Documentation](https://appium.io/docs/en/2.0/)
+=======
+# Robot-Framework-Practical
+Full-stack automation framework using Robot Framework for UI, API, and Mobile testing.
+>>>>>>> d2b1dde9c21c05ad82dd0d486b5cf712e22d4e41
